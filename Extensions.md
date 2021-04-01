@@ -7,10 +7,10 @@ Home Page: https://github.com/mhogomchungu/safaribooks
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/safaribooks.json
 
-Comments: User name and password are required before downloading any media and you can add them in the json
+Comment 1: User name and password are required before downloading any media and you can add them in the json
 file or in the application's option field and the password format is "USERNAME:PASSWORD".
 
-Comments: Make sure python3 is installed together with the following python3 packages: lxml>=4.1.1 and requests>=2.20.0
+Comment 2: Make sure python3 is installed together with the following python3 packages: lxml>=4.1.1 and requests>=2.20.0
 
 ## 2. yt-dlp.
 
