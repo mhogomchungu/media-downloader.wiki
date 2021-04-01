@@ -19,9 +19,11 @@ Download Url: https://github.com/mhogomchungu/media-downloader/releases/download
 Comment 1: User name and password are required before downloading any media and you can add them in the json
 file(look for "username" and "password" entries) or in the application's option field and the password format is "USERNAME:PASSWORD".
 
-Comment 2: Make sure python3 is installed together with the following python3 packages: lxml>=4.1.1 and requests>=2.20.0
+Commant 2: On Windows, the executable is self contained and does not have external dependencies.
 
-Comment 3: Media Downloader will automatically download this plugin's executable.
+Comment 3: On other platforms, make sure python3 is installed together with the following python3 packages: lxml>=4.1.1 and requests>=2.20.0
+
+Comment 4: Media Downloader will automatically download this plugin's executable.
 
 ### 2. yt-dlp.
 
