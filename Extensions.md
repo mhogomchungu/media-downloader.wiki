@@ -2,12 +2,11 @@
 This page contains a list of media downloader extensions and how to install them.
 ## How to install extensions.
 
-Do the following to add a plugin.
-1. Download a plugin.
+1. Download a plugin from below list.
 2. Start media downloader.
 3. Go to "Configure" tab.
 4. Click "Add a Plugin" button.
-5. Select the downloaded json file in step 1.
+5. Select the downloaded json file in step 1 to install it.
 
 ## Extension list.
 
