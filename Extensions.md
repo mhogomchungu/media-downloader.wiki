@@ -8,7 +8,7 @@ This page contains a list of media downloader extensions and how to install them
 4. Click "Add a Plugin" button.
 5. Select the downloaded json file in step 1 to install it.
 
-## Extension list.
+## Plugins list.
 
 ### 1. Safari books.
 
