@@ -1,5 +1,15 @@
 
-This page contains a list of media downloader extensions.
+This page contains a list of media downloader extensions and how to install them.
+# How to install extensions.
+
+Do the following to add a plugin.
+1. Download a plugin.
+2. Start media downloader.
+3. Go to "Configure" tab.
+4. Click "Add a Plugin" button.
+5. Select the downloaded json file in step 1.
+
+# Extension list.
 
 ## 1. Safari books.
 
@@ -8,15 +18,19 @@ Home Page: https://github.com/mhogomchungu/safaribooks
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/safaribooks.json
 
 Comment 1: User name and password are required before downloading any media and you can add them in the json
-file or in the application's option field and the password format is "USERNAME:PASSWORD".
+file(look for "username" and "password" entries) or in the application's option field and the password format is "USERNAME:PASSWORD".
 
 Comment 2: Make sure python3 is installed together with the following python3 packages: lxml>=4.1.1 and requests>=2.20.0
+
+Comment 3: Media Downloader will automatically download this plugin's executable.
 
 ## 2. yt-dlp.
 
 Home Page: https://github.com/yt-dlp/yt-dlp
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/yt-dlp.json
+
+Comment: Media Downloader will automatically download this plugin's executable.
 
 ## 2. wget.
 
