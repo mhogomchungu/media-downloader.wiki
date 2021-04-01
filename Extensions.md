@@ -16,14 +16,14 @@ Home Page: https://github.com/mhogomchungu/safaribooks
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/safaribooks.json
 
-Comment 1: User name and password are required before downloading any media and you can add them in the json
+User name and password are required before downloading any media and you can add them in the json
 file(look for "username" and "password" entries) or in the application's option field and the password format is "USERNAME:PASSWORD".
 
-Commant 2: On Windows, the executable is self contained and does not have external dependencies.
+On Windows, the executable is self contained and does not have external dependencies.
 
-Comment 3: On other platforms, make sure python3 is installed together with the following python3 packages: lxml>=4.1.1 and requests>=2.20.0
+On other platforms, make sure python3 is installed together with the following python3 packages: lxml>=4.1.1 and requests>=2.20.0
 
-Comment 4: Media Downloader will automatically download this plugin's executable.
+Media Downloader will automatically download this plugin's executable.
 
 ### 2. yt-dlp.
 
@@ -31,10 +31,12 @@ Home Page: https://github.com/yt-dlp/yt-dlp
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/yt-dlp.json
 
-Comment: Media Downloader will automatically download this plugin's executable.
+Media Downloader will automatically download this plugin's executable.
 
 ### 2. wget.
 
 Home Page: https://www.gnu.org/software/wget/
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/wget.json
+
+Media Downloader will NOT download this plugin's executable.
