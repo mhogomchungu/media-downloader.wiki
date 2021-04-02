@@ -23,7 +23,7 @@ On Windows, the executable is self contained and does not have external dependen
 
 On other platforms, make sure python3 is installed together with the following python3 packages: lxml>=4.1.1 and requests>=2.20.0
 
-Media Downloader will automatically download this plugin's executable.
+Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
 
 ### 2. yt-dlp.
 
@@ -31,7 +31,7 @@ Home Page: https://github.com/yt-dlp/yt-dlp
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/yt-dlp.json
 
-Media Downloader will automatically download this plugin's executable.
+Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
 
 ### 2. wget.
 
