@@ -9,7 +9,7 @@ Please refer to youtube-dl for all of its available options.
 
 ## 2. How to add custom commands to preset list.
 
-For easy access, you can add your own custom commands to the preset list by going to configure tab and then add them to the ```preset list``` field. Options are comma separated and written in a format of: ```$UINAME($FORMAT_CODE $REST_OF_YOUTUBE-DL-OPTIONS)```,for example, if you want to add custom commands from the above FAQ entry, then add the following entries to make them show up in the preset option menu.
+For easy access, you can add your own custom commands to the preset list by going to ```configure tab``` and then ```preset options``` tab. Options are comma separated and written in a format of: ```$UINAME($FORMAT_CODE $REST_OF_YOUTUBE-DL-OPTIONS)```,for example, if you want to add custom commands from the above FAQ entry, then add the following entries to make them show up in the preset option menu.
 ```
 1. BestAudio(bestaudio)
 2. BestAudio-mp3(bestaudio -x --audio-format mp3)
