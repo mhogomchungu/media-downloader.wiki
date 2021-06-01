@@ -39,6 +39,8 @@ Home Page: https://github.com/mikf/gallery-dl
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.4.0/gallery-dl.json
 
+Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
+
 ### 4. wget.
 
 Home Page: https://www.gnu.org/software/wget/
