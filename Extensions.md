@@ -41,6 +41,14 @@ Download Url: https://github.com/mhogomchungu/media-downloader/releases/download
 
 Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
 
+gallery-dl may ask for a username+password or a cookie file and steps to provide them are below:-
+
+1. Click "Configure" tab
+2. Click "Engine's Default Options".
+3. Select "gallery-dl" as engine name.
+4. If you want to use a cookie file then click the button to the right of the cookie file text field to bring up file chooser and choose a cookie file to be used.
+5. If you want to use a username+password combo,enter them in the "Default Download Options" text field and the format is "-u <username> -p <password>"
+
 ### 4. wget.
 
 Home Page: https://www.gnu.org/software/wget/
