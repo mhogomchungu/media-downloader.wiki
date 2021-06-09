@@ -24,6 +24,6 @@ what you seem to not want is the id part and you can remove it by doing the foll
 1. Go to "Configure" tab.
 2. Go to "Engines's Default Options" tab.
 3. Select the engine's name you want to change its options.
-4. In the default download options' text field, add ```-o %(title)s.%(ext)s```.
+4. In the default download options' text field, add ```-o %(title)s.%(ext)s```
 
 Be aware that the id part is useful and removing it may cause problems as discussed [here](https://github.com/ytdl-org/youtube-dl/issues/4331).
