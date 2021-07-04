@@ -9,12 +9,7 @@ Please refer to youtube-dl for all of its available options.
 
 ## 2. How to add custom commands to preset list.
 
-For easy access, you can add your own custom commands to the preset list by going to ```configure tab``` and then ```preset options``` tab. Options are comma separated and written in a format of: ```$UINAME($FORMAT_CODE $REST_OF_YOUTUBE-DL-OPTIONS)```,for example, if you want to add custom commands from the above FAQ entry, then add the following entries to make them show up in the preset option menu.
-```
-1. BestAudio(bestaudio)
-2. BestAudio-mp3(bestaudio -x --audio-format mp3)
-```
-This app does not assume its downloading media file from youtube and youtube media files do not get preferential treatment, it works equally to all websites that are supported by youtube-dl.
+For easy access, you can add your own custom commands to the preset list by going to ```configure tab``` and then ```preset options``` tab. In the ```Ui Name``` field, add a text that will show up in the preset list menu and in the ```Options``` field, add arguments that will be sent to the backend when the preset entry is selected and then press ```Add``` followed by ```Save```.
 
 ## 3. How to make downloaded media not have weird text in the file name.
 
