@@ -22,3 +22,9 @@ what you seem to not want is the id part and you can remove it by doing the foll
 4. In the default download options' text field, add ```-o %(title)s.%(ext)s```
 
 Be aware that the id part is useful and removing it may cause problems as discussed [here](https://github.com/ytdl-org/youtube-dl/issues/4331).
+
+## 4. How do i make downloaded media be in a subfolder with a name equal to the channel name.
+
+Add ```-o %(uploader)s/%(title)s-%(id)s.%(ext)s``` at the end of the option's field. The first entry in
+the options field must be quality specifier therefore the full entry to add must be something like
+```best -o %(uploader)s/%(title)s-%(id)s.%(ext)s```. For convenience and easier access, add the options to the preset list as explained in FAQ #2
