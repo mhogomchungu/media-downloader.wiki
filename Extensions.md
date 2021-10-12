@@ -27,13 +27,25 @@ Make sure you have working internet connection when installing this plugin becau
 
 ### 2. yt-dlp.
 
+This is a default plugin and is bundled.
+
 Home Page: https://github.com/yt-dlp/yt-dlp
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/yt-dlp.json
 
 Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
 
-### 3. gallery-dl.
+### 3. yt-dlp-aria2c.
+
+This is a yt-dlp extension customized to use aria2c as a downloader.
+
+Home Page: https://github.com/yt-dlp/yt-dlp
+
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.8.0/yt-dlp-aria2c.json
+
+Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
+
+### 4. gallery-dl.
 
 Home Page: https://github.com/mikf/gallery-dl
 
@@ -49,10 +61,28 @@ gallery-dl may ask for a username+password or a cookie file and steps to provide
 4. If you want to use a cookie file then click the button to the right of the cookie file text field to bring up file chooser and choose a cookie file to be used.
 5. If you want to use a username+password combo,enter them in the "Default Download Options" text field and the format is "-u $USERNAME -p $PASSWORD" where $USERNAME is your username and $PASSWORD is your password.
 
-### 4. wget.
+### 5. wget.
 
 Home Page: https://www.gnu.org/software/wget/
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/wget.json
 
 Media Downloader will NOT download this plugin's executable.
+
+### 6. aria2c.
+
+Home Page: https://aria2.github.io/
+
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.8.0/aria2c.json
+
+Executable for this plugin is bundled in Microsoft Windows.
+
+Media Downloader will NOT download this plugin's executable in Linux.
+
+### 7. youtube-dl.
+
+Home Page: https://github.com/ytdl-org/youtube-dl/
+
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.8.0/youtube-dl.json
+
+Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
