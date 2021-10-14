@@ -31,7 +31,3 @@ Be aware that the id part is useful and removing it may cause problems as discus
 3. Select the engine's name you want to change its options.
 4. Go to the default download options' text field.
 5. Replace ```-o %(title)s-%(id)s.%(ext)s``` with ```-o %(uploader)s/%(title)s-%(id)s.%(ext)s```.
-
-Add ```-o %(uploader)s/%(title)s-%(id)s.%(ext)s``` at the end of the option's field. The first entry in
-the options field must be quality specifier therefore the full entry to add must be something like
-```best -o %(uploader)s/%(title)s-%(id)s.%(ext)s```. For convenience and easier access, add the options to the preset list as explained in FAQ #2
