@@ -45,3 +45,9 @@ download in the ```Download Options``` text field. This is the place where
 you set what media quality you want to download.
 5. Press the ```Download``` button to start downloading and the UI will
 get disabled again until this step is finished.
+
+## 6. What are commonly used options in the "Get List Options" in the playlist tab.
+1. ```--playlist-items```. Use this option if you want to see only a selected entries in the playlist. An example that will cause media downloader to show playlist entries from the 12th entry to the 15th entry is ```--playlist-items 12-15```.
+2. ```--break-on-existing```. This option should be used if you want the processing of playlist entries to stop when the id of the current entry is found in the archive file.
+3. ```--skip-on-existing```. This option should be used if you want the item to be displayed in the UI but not get downloaded if its id is found in the archive file.
+4. ```--match-filter "duration<=300"```. This option should be used when you want to filter out all videos that are more than 300 seconds long.
