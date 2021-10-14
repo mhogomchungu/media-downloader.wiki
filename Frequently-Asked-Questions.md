@@ -37,7 +37,7 @@ Be aware that the id part is useful and removing it may cause problems as discus
 1. Enter the playlist url in the ```Enter Playlist URL``` text field.
 2. Enter the options necessary to filter out playlist entries you do
 not want in the ```Get List Options``` text field text field.
-3. Press the ```Get List`` button and observe that only the entries that
+3. Press the ```Get List``` button and observe that only the entries that
 match the criteria you entered above will show up on the UI. The UI
 will get disabled until this step is finished.
 4. Enter options necessary to customize what type of media you want to
