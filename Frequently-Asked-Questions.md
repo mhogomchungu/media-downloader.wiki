@@ -31,3 +31,17 @@ Be aware that the id part is useful and removing it may cause problems as discus
 3. Select the engine's name you want to change its options.
 4. Go to the default download options' text field.
 5. Replace ```-o %(title)s-%(id)s.%(ext)s``` with ```-o %(uploader)s/%(title)s-%(id)s.%(ext)s```.
+
+## 5. How do i use the playlist downloader tab.
+
+1. Enter the playlist url in the ```Enter Playlist URL``` text field.
+2. Enter the options necessary to filter out playlist entries you do
+not want in the ```Get List Options``` text field text field.
+3. Press the ```Get List`` button and observe that only the entries that
+match the criteria you entered above will show up on the UI. The UI
+will get disabled until this step is finished.
+4. Enter options necessary to customize what type of media you want to
+download in the ```Download Options``` text field. This is the place where
+you set what media quality you want to download.
+5. Press the ```Download``` button to start downloading and the UI will
+get disabled again until this step is finished.
