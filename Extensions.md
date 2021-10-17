@@ -12,6 +12,8 @@ This page contains a list of media downloader extensions and how to install them
 
 ### 1. Safari books.
 
+This plugin is used primarily to download media from https://www.oreilly.com/
+
 Home Page: https://github.com/mhogomchungu/safaribooks
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/safaribooks.json
@@ -28,6 +30,8 @@ Make sure you have working internet connection when installing this plugin becau
 ### 2. yt-dlp.
 
 This is a default plugin and is bundled.
+
+This plugin is primarily used to download media from youtube and other supported sites.
 
 Home Page: https://github.com/yt-dlp/yt-dlp
 
@@ -47,6 +51,8 @@ Make sure you have working internet connection when installing this plugin becau
 
 ### 4. gallery-dl.
 
+This plugin is used primarily to download media from instagram.
+
 Home Page: https://github.com/mikf/gallery-dl
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.4.0/gallery-dl.json
@@ -63,6 +69,8 @@ gallery-dl may ask for a username+password or a cookie file and steps to provide
 
 ### 5. wget.
 
+This plugin is used primarily to download regular large files from the internet.
+
 Home Page: https://www.gnu.org/software/wget/
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/wget.json
@@ -70,6 +78,8 @@ Download Url: https://github.com/mhogomchungu/media-downloader/releases/download
 Media Downloader will NOT download this plugin's executable.
 
 ### 6. aria2c.
+
+This plugin is used primarily to download regular large files from the internet.
 
 Home Page: https://aria2.github.io/
 
@@ -80,6 +90,8 @@ Executable for this plugin is bundled in Microsoft Windows.
 Media Downloader will NOT download this plugin's executable in Linux.
 
 ### 7. youtube-dl.
+
+This plugin is primarily used to download media from youtube and other supported sites.
 
 Home Page: https://github.com/ytdl-org/youtube-dl/
 
