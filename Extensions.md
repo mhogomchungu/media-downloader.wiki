@@ -29,7 +29,7 @@ Make sure you have working internet connection when installing this plugin becau
 
 ### 2. yt-dlp.
 
-This is a default plugin and is bundled.
+This is a default plugin, it is bundled and can not be removed.
 
 This plugin is primarily used to download media from youtube and other supported sites.
 
