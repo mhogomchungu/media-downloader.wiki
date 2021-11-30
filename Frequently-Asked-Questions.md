@@ -50,7 +50,7 @@ get disabled again until this step is finished.
 1. ```--playlist-items```. Use this option if you want to see only a selected entries in the playlist. An example that will cause media downloader to show playlist entries from the 12th entry to the 15th entry is ```--playlist-items 12-15```.
 2. ```--break-on-existing```. This option should be used if you want the processing of playlist entries to stop when the id of the current entry that is being processed is found in the archive file.
 3. ```--skip-on-existing```. This option should be used if you want the entry of a playlist to be displayed in the UI but not get downloaded when its id is found in the archive file.
-4. ```--match-filter "duration<=300"```. This option should be used when you want to filter out all videos that are more than 300 seconds long.
+4. ```--match-filter duration<=300```. This option should be used when you want to filter out all videos that are more than 300 seconds long.
 
 ## 7. How do i create a context menu on Chrome or Firefox to open links in Media Downloader.
 
