@@ -64,8 +64,8 @@ get disabled again until this step is finished.
 * Go to "engine's default options" sub tab.
 * Select the engine you want to configure in the "engine's name" drop down list.
 * Right click the table at the bottom of the tab. and then click "Add" entry on the generated list.
-* Enter a component of the url you want to be used as a filter in the "Url filter" text field.
-* Enter options(optional) you want to be applied in with the "Options" text field.
+* Enter a component of the url(example, streamable.com) you want to be used as a filter in the "Url filter" text field.
+* Enter options(optional)(example, mp4-mobile) you want to be applied in with the "Options" text field.
 * Click "Add".
 
 ## 9. How do i add subscriptions.
