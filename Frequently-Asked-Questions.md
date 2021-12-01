@@ -66,3 +66,23 @@ get disabled again until this step is finished.
 * Right click the table at the bottom of the tab. and then click "Add" entry on the generated list.
 * Enter a component of the url you want to be used as a filter in the "Url filter" text field.
 * Enter options(optional) you want to be applied in with the "Options" text field.
+* Click "Add".
+
+## 9. How do i add subscriptions.
+* Go to "Playlist downloader" tab.
+* Click the right most button that is on the same line as "Enter Playlist Url".
+* Select "Manage Subscription".
+* Enter a text you want to be seen in the Ui in the "Ui Name" text field.
+* Enter a subscription url in the "Url" text field.
+* "Get List Options" is optional and FAQ #6 explains what options can be set here.
+* Click "Add" to add the entry to the list.
+* Click "Done" when done.
+* Click the button again explained in step 2 above and the entry you added will be on list.
+
+## 9. In the playlist tab, what does "Show All Updated" do.
+
+It goes through all subscriptions and add new entries to the "Url To Download" list.
+
+## 10. In the playlist tab, what does "Show All Updated" do.
+
+It does what is explained in FAQ #9 and then automatically start downloading them.
