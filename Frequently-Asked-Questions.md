@@ -79,10 +79,10 @@ get disabled again until this step is finished.
 * Click "Done" when done.
 * Click the button again explained in step 2 above and the entry you added will be on list.
 
-## 9. What does "Show All Updated" menu entry do on the menu that is generated when a subscription button is clicked and the button is on the playlist downloader tab.
+## 10. What does "Show All Updated" menu entry do on the menu that is generated when a subscription button is clicked and the button is on the playlist downloader tab.
 
 It goes through all subscriptions and add new entries to the "Url To Download" list.
 
-## 10. What does "Download All Updated" menu entry do on the menu that is generated when a subscription button is clicked and the button is on the playlist downloader tab.
+## 11. What does "Download All Updated" menu entry do on the menu that is generated when a subscription button is clicked and the button is on the playlist downloader tab.
 
 It does what is explained in FAQ #9 and then automatically start downloading them.
