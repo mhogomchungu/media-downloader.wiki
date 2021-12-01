@@ -57,3 +57,12 @@ get disabled again until this step is finished.
  * If you are using Chrome then install [this](https://chrome.google.com/webstore/detail/external-application-butt/bifmfjgpgndemajpeeoiopbeilbaifdo?hl=en) extension and if you are using Firefox then install [this](https://addons.mozilla.org/en-US/firefox/addon/external-application/) extension.
  * Go to the extension's configuration page and then add ```-u [HREF]``` in the arguments text field if you want a link to simply be added to Media Downloader.
  * Go to extension's configuration page and then add ```-a -u [HREF]``` in the arguments text field if you want a link to be added to Media Downloader and Media Downloader to automatically start downloading it.  
+
+## 8. How do i set it up so that a url from a particular website is always managed by a particular extension and with customized options,to be specific, how do i set up "yt-dlp" to be used with download option of "mp4-mobile" with any link from "streamable.com".
+
+* Go to configure tab.
+* Go to "engine's default options" sub tab.
+* Select the engine you want to configure in the "engine's name" drop down list.
+* Right click the table at the bottom of the tab. and then click "Add" entry on the generated list.
+* Enter a component of the url you want to be used as a filter in the "Url filter" text field.
+* Enter options(optional) you want to be applied in with the "Options" text field.
