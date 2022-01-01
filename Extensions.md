@@ -16,7 +16,7 @@ This plugin is used primarily to download media from https://www.oreilly.com/
 
 Home Page: https://github.com/mhogomchungu/safaribooks
 
-Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/safaribooks.json
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.2.0/safaribooks.json
 
 User name and password are required before downloading any media and you can add them in the json
 file(look for "username" and "password" entries) or in the application's option field and the password format is "USERNAME:PASSWORD".
@@ -35,7 +35,7 @@ This plugin is primarily used to download media from youtube and other supported
 
 Home Page: https://github.com/yt-dlp/yt-dlp
 
-Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/yt-dlp.json
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.2.0/yt-dlp.json
 
 Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
 
@@ -45,7 +45,7 @@ This is a yt-dlp extension customized to use aria2c as a downloader.
 
 Home Page: https://github.com/yt-dlp/yt-dlp
 
-Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.8.0/yt-dlp-aria2c.json
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.2.0/yt-dlp-aria2c.json
 
 Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
 
@@ -55,7 +55,7 @@ This plugin is used primarily to download media from instagram.
 
 Home Page: https://github.com/mikf/gallery-dl
 
-Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.4.0/gallery-dl.json
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.2.0/gallery-dl.json
 
 Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
 
@@ -73,7 +73,7 @@ This plugin is used primarily to download regular large files from the internet.
 
 Home Page: https://www.gnu.org/software/wget/
 
-Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.2.0/wget.json
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.2.0/wget.json
 
 Media Downloader will NOT download this plugin's executable.
 
@@ -83,18 +83,26 @@ This plugin is used primarily to download regular large files from the internet.
 
 Home Page: https://aria2.github.io/
 
-Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.8.0/aria2c.json
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.2.0/aria2c.json
 
 Executable for this plugin is bundled in Microsoft Windows.
 
 Media Downloader will NOT download this plugin's executable in Linux.
 
-### 7. youtube-dl.
+### 7. yt-dlp-ffmpeg.
+
+This is a yt-dlp extension customized to use ffmpeg as a downloader.
+
+Home Page: https://github.com/yt-dlp/yt-dlp
+
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.2.0/yt-dlp-ffmpeg.json
+
+### 8. youtube-dl.
 
 This plugin is primarily used to download media from youtube and other supported sites.
 
 Home Page: https://github.com/ytdl-org/youtube-dl/
 
-Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/1.8.0/youtube-dl.json
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.2.0/youtube-dl.json
 
 Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
