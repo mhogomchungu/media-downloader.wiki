@@ -55,8 +55,10 @@ get disabled again until this step is finished.
 ## 7. How do i create a context menu on Chrome or Firefox to open links in Media Downloader.
 
  * If you are using Chrome then install [this](https://chrome.google.com/webstore/detail/external-application-butt/bifmfjgpgndemajpeeoiopbeilbaifdo?hl=en) extension and if you are using Firefox then install [this](https://addons.mozilla.org/en-US/firefox/addon/external-application/) extension.
- * Go to the extension's configuration page and then add ```-u [HREF]``` in the arguments text field if you want a link to simply be added to Media Downloader.
- * Go to extension's configuration page and then add ```-a -u [HREF]``` in the arguments text field if you want a link to be added to Media Downloader and Media Downloader to automatically start downloading it.  
+ * Go to the extension's configuration page and then do the following:-
+ ** Add ```Open in Media Downloader``` in the ```Display Name``` text field. This name will show up in the browser's context menu.
+ ** Add the full path to Media Downloader executable in the ```Executable Name``` text field.
+ ** Add ```-u [HREF]``` in the arguments text field if you want a link to simply be added to Media Downloader or add ```-a -u [HREF]``` if you want a link to be added to Media Downloader and Media Downloader to automatically start downloading it.  
 
 ## 8. How do i set it up so that a url from a particular website is always managed by a particular extension and with customized options,to be specific, how do i set up "yt-dlp" to be used with download option of "mp4-mobile" with any link from "streamable.com".
 
