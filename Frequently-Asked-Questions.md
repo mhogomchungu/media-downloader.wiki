@@ -92,7 +92,7 @@ It goes through all subscriptions and add new entries to the "Url To Download" l
 
 It does what is explained in FAQ #9 and then automatically start downloading them.
 
-## 12. How do i add a theme with different colors.
+## 12. How do i add a theme.
 * Go to Configure tab and then click the button that is to the right of dark theme drop down button.
 * In the file dialog window that will show up, create a copy of the "Dark.json" file and give the copy a name of your choice.
 * Explanations for different options is below.
