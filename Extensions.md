@@ -106,3 +106,14 @@ Home Page: https://github.com/ytdl-org/youtube-dl/
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.2.0/youtube-dl.json
 
 Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
+
+### 9. lux
+
+This plugin is primarily used to download media from youtube and other supported sites.
+
+Home Page: https://github.com/iawia002/lux
+
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.3.0/lux.json
+
+Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
+
