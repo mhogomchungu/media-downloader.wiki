@@ -98,3 +98,7 @@ It does what is explained in FAQ #9 and then automatically start downloading the
 * Explanations for different options is below.
 * A list of Qt::GlobalColor is [here](https://doc.qt.io/qt-5/qcolor.html#predefined-colors).
 * You can google for rgba values for colors that you want to use and [this](http://www.flatuicolorpicker.com/grey-rgba-color-model/) link seems to be a good start for gray values
+
+## 13. How do i add Url to batch downloader from a CLI.
+* If you want the url to just be added, use CLI options of ```-u URL```
+* If you want the url to be added and to automatically start downloading it, use CLI option of ```-a -u URL```
