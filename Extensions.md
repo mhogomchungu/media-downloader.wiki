@@ -125,7 +125,7 @@ Home Page: https://github.com/soimort/you-get
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.4.0/you-get.json
 
-Media Downloader WILL NOT install this program for you and install it the way its home page recommend and Media Downloader should be able to pick it up.
+Media Downloader WILL NOT install this program for you and FIRST install it the way its home page recommend and Media Downloader should be able to pick it up.
 
 ### 11. svtplay-dl
 
@@ -135,4 +135,4 @@ Home Page: https://github.com/spaam/svtplay-dl
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.4.0/svtplay-dl.json
 
-Media Downloader WILL NOT install this program for you and install it the way its home page recommend and Media Downloader should be able to pick it up.
+Media Downloader WILL NOT install this program for you and FIRST install it the way its home page recommend and Media Downloader should be able to pick it up.
