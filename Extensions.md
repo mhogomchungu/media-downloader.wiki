@@ -117,3 +117,22 @@ Download Url: https://github.com/mhogomchungu/media-downloader/releases/download
 
 Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
 
+### 10. you-get
+
+This program is a "tiny command-line utility to download media contents (videos, audios, images) from the Web, in case there is no other handy way to do it".
+
+Home Page: https://github.com/soimort/you-get
+
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.4.0/you-get.json
+
+Media Downloader WILL NOT install this program for you and install it the way its home page recommend and Media Downloader should be able to pick it up.
+
+### 11. svtplay-dl
+
+This program is used to download media from a list of websites listed [here](https://svtplay-dl.se/sites/).
+
+Home Page: https://github.com/spaam/svtplay-dl
+
+Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.4.0/svtplay-dl.json
+
+Media Downloader WILL NOT install this program for you and install it the way its home page recommend and Media Downloader should be able to pick it up.
