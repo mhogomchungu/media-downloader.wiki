@@ -138,5 +138,5 @@ Download Url: https://github.com/mhogomchungu/media-downloader/releases/download
 Media Downloader WILL NOT install this program for you and FIRST install it the way its home page recommend and Media Downloader should be able to pick it up.
 
 #### How to make Media Downloader see svtplay-dl.exe. 
-1. If you are using a portable version of "Media Downloader" then enter the "Media Downloader" folder and then put "svtplay-dl.exe" in "3rdParty" subfolder and then restart "Media Downloader".
-2. If you are using the installation version of Media Downloader then put "svtplay-dl.exe" in "C:\Program Files (x86)\Media Downloader\3rdParty" folder and then restart "Media Downloader".
+1. If you are using a portable version of ```Media Downloader``` then enter the ```Media Downloader``` folder and then put ```svtplay-dl.exe``` in ```3rdParty``` subfolder and then restart "Media Downloader".
+2. If you are using the installation version of Media Downloader then put "svtplay-dl.exe" in ```C:\Program Files (x86)\Media Downloader\3rdParty``` folder and then restart ```Media Downloader```.
