@@ -125,7 +125,7 @@ Home Page: https://github.com/soimort/you-get
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.4.0/you-get.json
 
-Media Downloader WILL NOT install this program for you and FIRST install it the way its home page recommend and Media Downloader should be able to pick it up.
+Make sure you have working internet connection when installing this plugin because Media Downloader will automatically download its executable.
 
 ### 11. svtplay-dl
 
