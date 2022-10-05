@@ -75,7 +75,9 @@ Home Page: https://www.gnu.org/software/wget/
 
 Download Url: https://github.com/mhogomchungu/media-downloader/releases/download/2.2.0/wget.json
 
-Media Downloader will NOT download this plugin's executable.
+Wget is bundled in the Windows version of Media Downloader as of version 2.6.0.
+
+Media Downloader will NOT download this plugin's executable in other operating systems.
 
 ### 6. aria2c.
 
