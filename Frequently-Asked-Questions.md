@@ -51,6 +51,7 @@ get disabled again until this step is finished.
 2. ```--break-on-existing```. This option should be used if you want the processing of playlist entries to stop when the id of the current entry that is being processed is found in the archive file.
 3. ```--skip-on-existing```. This option should be used if you want the entry of a playlist to be displayed in the UI but not get downloaded when its id is found in the archive file.
 4. ```--match-filter duration<=300```. This option should be used when you want to filter out all videos that are more than 300 seconds long.
+5. ```--encoding utf-8```. Try this option if none Latin characters do not show up as expected.
 
 ## 7. How do i create a context menu on Chrome or Firefox to open links in Media Downloader.
 
