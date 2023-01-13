@@ -24,13 +24,14 @@ what you seem to not want is the id part and you can remove it by doing the foll
 
 Be aware that the id part is useful and removing it may cause problems as discussed [here](https://github.com/ytdl-org/youtube-dl/issues/4331).
 
-## 4. How do i make downloaded media be in a subfolder with a name equal to the channel name.
+## 4. How do i make downloaded media be in a subfolder with a name equal to the playlist name.
 
 1. Go to "Configure" tab.
 2. Go to "Engines's Default Options" tab.
-3. Select the engine's name you want to change its options.
-4. Go to the default download options' text field.
-5. Replace ```-o %(title)s-%(id)s.%(ext)s``` with ```-o %(uploader)s/%(title)s-%(id)s.%(ext)s```.
+3. Set engine name to "yt-dlp".
+4. At the "Options To Add" text field, add ```-o --newline --ignore-config --no-playlist -o %(playlist_title)s-%(title).200s-%(id)s.%(ext)s```.
+5. Click Add.
+6. Go to playlist downloader tab and then click the button that is at the far right of the ```Download Options``` text field and you will see the entry you just added, select it and continue normally to download download your playlist.
 
 ## 5. How do i use the playlist downloader tab.
 
