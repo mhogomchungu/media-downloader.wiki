@@ -29,7 +29,7 @@ Be aware that the id part is useful and removing it may cause problems as discus
 1. Go to "Configure" tab.
 2. Go to "Engines's Default Options" tab.
 3. Set engine name to "yt-dlp".
-4. At the "Options To Add" text field, add ```-o --newline --ignore-config --no-playlist -o %(playlist_title)s-%(title).200s-%(id)s.%(ext)s```.
+4. At the "Options To Add" text field, add ```-o --newline --ignore-config --no-playlist -o %(playlist_title)s/%(title).200s-%(id)s.%(ext)s```.
 5. Click Add.
 6. Go to playlist downloader tab and then click the button that is at the far right of the ```Download Options``` text field and you will see the entry you just added, select it and continue normally to download download your playlist.
 
