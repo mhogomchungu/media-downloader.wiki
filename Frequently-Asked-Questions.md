@@ -16,9 +16,9 @@ For easy access, you can add your own custom commands to the preset list by goin
 By default, youtube-dl and its forks create files that are in ```title-id.extension``` format and
 what you seem to not want is the id part and you can remove it by doing the following:-
 
-1. Go to "Configure" tab.
-2. Go to "Engines's Default Options" tab.
-3. At the "Engine's Name" drop down list, select an engine you want to change its option.
+1. Go to ```Configure``` tab.
+2. Go to ```Engines's Default Options``` tab.
+3. At the ```Engine's Name``` drop down list, select an engine you want to change its option.
 4. At the "Options To Add" text field, add ```-o %(title)s.%(ext)s```.
 5. Click ```Add```.
 6. Right click the newly added entry and then select ```Set As Default```.
