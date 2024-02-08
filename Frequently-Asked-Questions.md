@@ -103,6 +103,17 @@ It does what is explained in FAQ #9 and then automatically start downloading the
 * A list of Qt::GlobalColor is [here](https://doc.qt.io/qt-5/qcolor.html#predefined-colors).
 * You can google for rgba values for colors that you want to use and [this](http://www.flatuicolorpicker.com/grey-rgba-color-model/) link seems to be a good start for gray values
 
-## 13. How do i add Url to batch downloader from a CLI.
+## 13. How do i add Url to batch downloader from CLI.
 * If you want the url to just be added, use CLI options of ```-u ${URL}```
 * If you want the url to be added and to automatically start downloading it, use CLI option of ```-a -u ${URL}```
+
+## 14. How do i start updating from git channel instead of release channel when using Windows.
+* Set option "configure->general options->actions at startup->show
+version info and autodownload updates".
+* Go to basic downloader tab and look at where the "app data path" is and go to that folder.
+* Close Media Downloader.
+*  While there, go to the "settings" folder and open the settings file
+in it with a text editor.
+* Look for the option "WindowsUpdateChannel" and change its value to "git".Add the option if it is not there. To go back to release channel, set the value to "release".
+* Start Media Downloader.
+
