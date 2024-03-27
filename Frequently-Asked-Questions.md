@@ -66,6 +66,7 @@ get disabled again until this step is finished.
  2. Add the full path to Media Downloader executable in the ```Executable Name``` text field.
 
  3. Add ```-u [HREF]``` in the arguments text field if you want a link to simply be added to Media Downloader or add ```-a -u [HREF]``` if you want a link to be added to Media Downloader and Media Downloader to automatically start downloading it.  
+ 4. Instruction on how to install the native client will be displayed once the toolbar button is clicked.
 
 ## 8. How do i set it up so that a url from a particular website is always managed by a particular extension and with customized options,to be specific, how do i set up "yt-dlp" to be used with download option of "mp4-mobile" with any link from "streamable.com".
 
