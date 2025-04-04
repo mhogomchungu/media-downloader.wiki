@@ -119,6 +119,6 @@ in it with a text editor.
 
 ## 15. How do i import cookies from firefox's forks?
 * Go to "configure" tab and then to "engine's default's options" sub tab.
-* In the text field that accepts name of a web browser to get cookie from, add "firefox:MMM" where "MMM" is the full path the browser's profile file, example entry is "firefox:C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles\12345678.default-release".
+* In the text field that accepts name of a web browser to get cookie from, add "firefox:MMM" where "MMM" is the full path to the browser's profile folder, example entry is "firefox:C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles\12345678.default-release".
 * Click "save".
 
