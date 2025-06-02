@@ -67,15 +67,15 @@ get disabled again until this step is finished.
  3. Add ```-u [HREF]``` in the arguments text field if you want a link to simply be added to Media Downloader or add ```-a -u [HREF]``` if you want a link to be added to Media Downloader and Media Downloader to automatically start downloading it.  
  4. Instruction on how to install the native client will be displayed once the toolbar button is clicked.
 
-## 8. How do i set it up so that a url from a particular website is always managed by a particular extension and with customized options,to be specific, how do i set up "yt-dlp" to be used with download option of "mp4-mobile" with any link from "streamable.com".
+## 8. How do i set it up so that a url from a particular website is always managed by a particular extension and with customized options?,to be specific, how do i set up "yt-dlp" to be used with download option of "mp4-mobile" with any link from "streamable.com".
 
 * Go to configure tab.
-* Go to "engine's default options" sub tab.
+* Go to "Url Manager" sub tab.
 * Select the engine you want to configure in the "engine's name" drop down list.
-* Right click the table at the bottom of the tab. and then click "Add" entry on the generated list.
-* Enter a component of the url(example, streamable.com) you want to be used as a filter in the "Url filter" text field.
+* Enter a component of the url(example, streamable.com) you want to be used as a filter in the "Url Filter" text field.
 * Enter options(optional)(example, mp4-mobile) you want to be applied in with the "Options" text field.
 * Click "Add".
+* Click "Save".
 
 ## 9. How do i add subscriptions.
 * Go to "Playlist downloader" tab.
